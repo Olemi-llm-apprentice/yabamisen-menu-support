@@ -26,10 +26,11 @@ export const menuData: MenuItem[] = [
     spicyLevel: 5,
     tags: ['看板メニュー', 'ニンニク', '激辛', '名古屋めし'],
     recommend: true,
+    imageUrl: '/images/menu/taiwan-ramen.jpeg',
   },
   {
     id: 'taiwan-ramen-american',
-    name: '台湾ラーメン（アメリカン）',
+    name: '台湾ラーメン(アメリカン)',
     nameEn: 'Taiwan Ramen (American)',
     category: '麺類',
     price: 930,
@@ -37,6 +38,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 2,
     tags: ['ニンニク', 'マイルド', '初心者向け'],
     recommend: true,
+    imageUrl: '/images/menu/taiwan-ramen.jpeg',
   },
   {
     id: 'hormone-ramen',
@@ -48,6 +50,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 2,
     tags: ['ホルモン', 'ニンニク', '人気'],
     recommend: true,
+    imageUrl: '/images/menu/hormone-ramen.jpg',
   },
   {
     id: 'asari-ramen',
@@ -59,6 +62,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 0,
     tags: ['あっさり', '海鮮'],
     recommend: false,
+    imageUrl: '/images/menu/asari-ramen.jpg',
   },
 
   // 炒め物
@@ -72,6 +76,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 0,
     tags: ['ニンニク', '野菜', '人気', 'ヘルシー'],
     recommend: true,
+    imageUrl: '/images/menu/aonasai-itame.jpg',
   },
   {
     id: 'asari-itame',
@@ -83,6 +88,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 0,
     tags: ['ニンニク', '海鮮', 'おつまみ'],
     recommend: false,
+    imageUrl: '/images/menu/asari-itame.jpg',
   },
   {
     id: 'kobukuro',
@@ -90,10 +96,11 @@ export const menuData: MenuItem[] = [
     nameEn: 'Kobukuro',
     category: '炒め物',
     price: 930,
-    description: 'ホルモン（小腸）を使った炒め物。プリプリの食感とニンニクの香りがたまらない。ビールとの相性抜群。',
+    description: 'ホルモン(小腸)を使った炒め物。プリプリの食感とニンニクの香りがたまらない。ビールとの相性抜群。',
     spicyLevel: 1,
     tags: ['ホルモン', 'ニンニク', 'おつまみ', '人気'],
     recommend: true,
+    imageUrl: '/images/menu/kobukuro.jpg',
   },
   {
     id: 'mapo-tofu',
@@ -105,6 +112,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 4,
     tags: ['辛い', '豆腐', '本格中華'],
     recommend: false,
+    imageUrl: '/images/menu/mapo-tofu.jpg',
   },
 
   // 揚げ物
@@ -118,6 +126,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 3,
     tags: ['ニンニク', '辛い', '肉'],
     recommend: true,
+    imageUrl: '/images/menu/subuta.jpg',
   },
   {
     id: 'gyoza',
@@ -129,6 +138,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 0,
     tags: ['ニンニク', '定番'],
     recommend: false,
+    imageUrl: '/images/menu/gyoza.jpg',
   },
 
   // ご飯もの
@@ -142,6 +152,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 5,
     tags: ['辛い', 'ニンニク', 'がっつり'],
     recommend: true,
+    imageUrl: '/images/menu/taiwan-don.jpg',
   },
   {
     id: 'garlic-fried-rice',
@@ -153,6 +164,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 0,
     tags: ['ニンニク', '人気'],
     recommend: true,
+    imageUrl: '/images/menu/garlic-fried-rice.jpeg',
   },
   {
     id: 'white-rice',
@@ -164,6 +176,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 0,
     tags: ['定番'],
     recommend: false,
+    imageUrl: '/images/menu/white-rice.jpg',
   },
 
   // スープ・小鉢
@@ -177,6 +190,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 0,
     tags: ['あっさり'],
     recommend: false,
+    imageUrl: '/images/menu/egg-soup.jpg',
   },
 
   // デザート
@@ -190,6 +204,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 0,
     tags: ['デザート', '人気'],
     recommend: true,
+    imageUrl: '/images/menu/annin-soft.jpg',
   },
   {
     id: 'annin-tofu',
@@ -201,6 +216,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 0,
     tags: ['デザート', '東京限定'],
     recommend: true,
+    imageUrl: '/images/menu/annin-tofu.jpg',
   },
 
   // ドリンク
@@ -214,6 +230,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 0,
     tags: ['アルコール'],
     recommend: true,
+    imageUrl: '/images/menu/beer.jpg',
   },
   {
     id: 'highball',
@@ -225,6 +242,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 0,
     tags: ['アルコール'],
     recommend: false,
+    imageUrl: '/images/menu/highball.png',
   },
   {
     id: 'oolong-tea',
@@ -236,6 +254,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 0,
     tags: ['ノンアルコール'],
     recommend: false,
+    imageUrl: '/images/menu/oolong-tea.jpg',
   },
   {
     id: 'cola',
@@ -247,6 +266,7 @@ export const menuData: MenuItem[] = [
     spicyLevel: 0,
     tags: ['ノンアルコール'],
     recommend: false,
+    imageUrl: '/images/menu/cola.jpg',
   },
 ];
 

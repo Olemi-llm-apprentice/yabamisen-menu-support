@@ -5,6 +5,8 @@ interface MenuCardProps {
 }
 
 export function MenuCard({ item }: MenuCardProps) {
+  const defaultImage = '/images/menu/placeholder.jpg';
+  
   const getSpicyLevelEmoji = (level: number) => {
     if (level === 0) return "⚪";
     if (level === 1) return "🌶️";
@@ -28,6 +30,20 @@ export function MenuCard({ item }: MenuCardProps) {
       {item.recommend && (
         <div className="absolute top-2 right-2 bg-red-600 text-white text-xs font-bold px-2 py-1 rounded">
           おすすめ
+        </div>
+      )}
+
+      {item.imageUrl && (
+        <div className="mb-3 w-full h-48 overflow-hidden rounded-lg bg-gray-100">
+          <img
+            src={item.imageUrl || defaultImage}
+            alt={item.name}
+            className="w-full h-full object-cover"
+            onError={(e) => {
+              const target = e.target as HTMLImageElement;
+              target.src = defaultImage;
+            }}
+          />
         </div>
       )}
 
